@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ntv.cx&sz=%size%",
-        "fileHash": "sha256-9009972d5154c8abe1f0888d67e83bb38af647130f573d6b8895a8056d0c94cb",
+        "fileHash": "sha256-61e0ed5b80539b9da3f7faf3c90430af67abcc6cbe6bbaa6676fde1588ebb21d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/passthelemon/ntv-cloudstream",
-        "fileSize": 37218,
+        "fileSize": 37211,
         "status": 1,
         "language": "en",
         "authors": [
