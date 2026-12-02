@@ -1,0 +1,8 @@
+{
+  "name": "NTVStream Repo",
+  "description": "Custom NTV.cx Live Sports & TV Channels Repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/passthelemon/ntv-cloudstream/builds/plugins.json"
+  ]
+}
