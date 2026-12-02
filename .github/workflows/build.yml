@@ -20,8 +20,8 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Build and Deploy to builds branch
+      - name: Build and Deploy
         uses: recloudstream/gradle-bundle@master
         with:
           java-version: 17
-           deploy-branch: builds
+          deploy-branch: builds
