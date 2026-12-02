@@ -10,6 +10,8 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout Source
         uses: actions/checkout@v4
@@ -20,8 +22,21 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Build and Deploy
-        uses: recloudstream/gradle-bundle@master
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
         with:
-          java-version: 17
-          deploy-branch: builds
+          gradle-version: '8.10.2'
+
+      - name: Generate Gradle Wrapper & Build Plugin
+        run: |
+          gradle wrapper
+          chmod +x gradlew
+          ./gradlew make makePluginsJson
+
+      - name: Deploy to builds branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: builds
+          publish_dir: ./build
+          keep_files: false
