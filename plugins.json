@@ -1,0 +1,22 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ntv.cx&sz=%size%",
+        "fileHash": "sha256-9009972d5154c8abe1f0888d67e83bb38af647130f573d6b8895a8056d0c94cb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/passthelemon/ntv-cloudstream",
+        "fileSize": 37218,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "ENI"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "NtvCx",
+        "description": "NTV.cx Live Sports, PPV Events & 24/7 TV Channels",
+        "url": "https://raw.githubusercontent.com/passthelemon/ntv-cloudstream/builds/NtvCx.cs3",
+        "name": "NtvCx"
+    }
+]
